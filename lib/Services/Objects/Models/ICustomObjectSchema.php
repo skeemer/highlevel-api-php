@@ -60,9 +60,9 @@ class ICustomObjectSchema
     public string $date_updated;
 
     /**
-     * @var array&lt;string, mixed&gt;|null
+     * @var string|null
      */
-    public ?array $type = null;
+    public ?string $type = null;
 
     /**
      * Create model from array data
